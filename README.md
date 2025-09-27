@@ -164,29 +164,29 @@ select * ,
 
 # Findings
 
-### Sales data shows clear seasonal and monthly trends, with certain months outperforming others.
+### - Sales data shows clear seasonal and monthly trends, with certain months outperforming others.
 
-### Clothing and Beauty categories stand out as major contributors to overall revenue.
+### - Clothing and Beauty categories stand out as major contributors to overall revenue.
 
-### High-value transactions (sales > 100) highlight premium customers worth focusing on.
+### - High-value transactions (sales > 100) highlight premium customers worth focusing on.
 
-### Top customers contribute disproportionately to total sales, showing the importance of retention.
+### - Top customers contribute disproportionately to total sales, showing the importance of retention.
 
-### Gender-based patterns reveal differences in category preferences.
+### - Gender-based patterns reveal differences in category preferences.
 
-### Customer demographics (like age) influence purchase behavior in specific categories.
+### - Customer demographics (like age) influence purchase behavior in specific categories.
 
-### Shift-wise analysis indicates peak order times, useful for staffing and inventory planning.
+### - Shift-wise analysis indicates peak order times, useful for staffing and inventory planning.
 
 
 # Conclusion
 
-### SQL-based analysis provided actionable business insights from raw retail sales data.
+### - SQL-based analysis provided actionable business insights from raw retail sales data.
 
-### Findings can guide inventory decisions, promotional timing, and targeted marketing.
+### - Findings can guide inventory decisions, promotional timing, and targeted marketing.
 
-### Understanding customer behavior and demographics supports better segmentation and loyalty strategies.
+### - Understanding customer behavior and demographics supports better segmentation and loyalty strategies.
 
-### Operational insights (shift trends, bulk orders) help in resource optimization.
+### - Operational insights (shift trends, bulk orders) help in resource optimization.
 
-### Overall, the project proves that data-driven decision-making is essential for retail growth and efficiency.
+### - Overall, the project proves that data-driven decision-making is essential for retail growth and efficiency.
